@@ -7,6 +7,7 @@
 由 third-party.sh 拉取得到。
 
 1. hacker-news
+1. llm-wiki：源自 Hermes Agent
 
 ## 2. 支持的 Agent 列表
 
