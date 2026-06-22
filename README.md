@@ -14,6 +14,7 @@ code-reviewer | 代码审查：对 git diff / PR / 代码片段进行深度审�
 
 1. hacker-news
 1. llm-wiki：源自 Hermes Agent
+1. architect：源自 [architecture-copilot](https://github.com/study8677/architecture-copilot)
 
 ## 2. 支持的 Agent 列表
 
