@@ -1,11 +1,7 @@
 ---
-name: hacker-news
+name: hackernews
 description: Hacker News API for stories and comments. Use when user mentions "Hacker
   News", "HN", "Y Combinator", or asks about tech news.
-requires:
-  bins:
-    - curl
-    - jq
 ---
 
 # Hacker News API
